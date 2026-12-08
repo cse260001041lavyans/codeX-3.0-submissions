@@ -22,6 +22,10 @@ Note: Colab disconnected, so `experiment_log.csv` was rebuilt from the printed r
 
 10,000 MNIST images, 10 clusters with K-Means. ARI = 0.347, NMI = 0.477. The elbow curve had no sharp bend and the silhouette scores were low (0.06 to 0.09), so I used k = 10 because there are 10 digits. PCA and t-SNE plots are inside the notebook.
 
+![Elbow and silhouette](elbow_silhouette.png)
+![PCA clusters](pca_clusters.png)
+![t-SNE clusters](tsne_clusters.png)
+
 ## Not done
 
 PS0 Part A and PS1 Task A were not attempted.
