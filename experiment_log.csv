@@ -1,0 +1,4 @@
+run,change,val_acc,train_acc,gap,minutes,note
+1,baseline,0.5435,0.6320,0.0885,14.0,Baseline. Best val_acc at epoch 18. Early stopping ended the run at epoch 24.
+2,augment=True,0.4916,0.5229,0.0312,15.5,Augmentation shrank the gap but lowered val_acc. The model is not overfitting much.
+3,augment=True and learning_rate=0.003,0.4582,0.4801,0.0219,18.7,Built on Run 2 with a higher learning rate. Training was less stable and val_acc fell.
