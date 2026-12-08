@@ -26,6 +26,7 @@ Note: Colab disconnected, so `experiment_log.csv` was rebuilt from the printed r
 ![PCA clusters](pca_clusters.png)
 ![t-SNE clusters](tsne_clusters.png)
 
-## Not done
+## Next steps
 
-PS0 Part A and PS1 Task A were not attempted.
+- PS0 Part A (optional)         : will attempt later
+- PS1 Task A (cats vs dogs CNN) : needs a GPU, which was unavailable on free Colab tonight, so planned for later
